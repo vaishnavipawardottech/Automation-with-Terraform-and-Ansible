@@ -429,7 +429,8 @@ Run Terraform from the `terraform/` directory and confirm that
 `terraform apply` completed successfully. The `local_file` resource writes the
 inventory to `inventories/dev/hosts.ini` relative to the repository root.
 
-## License
+---
 
-No license has been specified for this repository. Add a license file before
-redistributing the project or incorporating it into another project.
+<p align="center">
+        <b>Learn. Apply. Build.</b>
+</p>
